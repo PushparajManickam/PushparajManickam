@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **flutter framework**
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://pushparajmanickam.github.io/custom_portfolio/)
+- 👨‍💻 All of my projects are available at [Portfolio](https://pushparajmanickam.github.io/pushparaj_portfolio/)
 
 - 💬 Ask me about **flutter and dart**
 
@@ -50,3 +50,4 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pushparajmanickam&show_icons=true&locale=en&layout=compact" alt="pushparaj" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pushparajmanickam&" alt="pushparajmanickam" /></p>
+
